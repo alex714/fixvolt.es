@@ -44,6 +44,11 @@
     .card { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:20px; }
     .card h3 { font-size:1.05rem; margin-bottom:6px; font-weight:600; }
     .card p { color:var(--muted); font-size:.9rem; }
+    .photo-card { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:0; overflow:hidden; }
+    .photo-card img { width:100%; height:220px; object-fit:cover; display:block; }
+    .photo-card div { padding:14px; }
+    .photo-card h3 { margin:0 0 4px; font-size:1rem; }
+    .photo-card p { margin:0; font-size:.85rem; color:var(--muted); }
     .contact { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:28px; }
     footer { padding:32px 0; color:var(--muted); font-size:.86rem; text-align:center; border-top:1px solid var(--border); }
     @media (max-width:720px) { h1 { font-size:1.85rem; } .hero { padding:56px 0 40px; } }
@@ -86,6 +91,57 @@
           <div class="card">
             <h3>Electrónica de bombas de calor</h3>
             <p>Placas de control y módulos de potencia de compresores inverter.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Trabajos realizados — reparación a nivel de componentes</h2>
+        <p class="sub">Ejemplos de placas Deye ESS / BMS que reparamos. Localizamos componentes dañados (MOSFET, drivers, condensadores, interfaces de comunicación) y los reparamos en lugar de cambiar bloques enteros.</p>
+        <div class="grid" style="grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));">
+          <div class="photo-card">
+            <img src="/img/P1060430.JPG" alt="Placa Deye ESS — sección de potencia y BMS">
+            <div>
+              <h3>Placa Deye ESS</h3>
+              <p>Sección de potencia y comunicación BMS.</p>
+            </div>
+          </div>
+          <div class="photo-card">
+            <img src="/img/P1060439.JPG" alt="Circuito de control en placa Deye">
+            <div>
+              <h3>Circuito de control</h3>
+              <p>MCU y periféricos.</p>
+            </div>
+          </div>
+          <div class="photo-card">
+            <img src="/img/P1060457.JPG" alt="Componentes de potencia">
+            <div>
+              <h3>Componentes de potencia</h3>
+              <p>MOSFET, drivers y pistas.</p>
+            </div>
+          </div>
+          <div class="photo-card">
+            <img src="/img/P1060487.JPG" alt="Detalle de soldadura y componentes">
+            <div>
+              <h3>Nivel de componentes</h3>
+              <p>Reparación de elementos concretos.</p>
+            </div>
+          </div>
+          <div class="photo-card">
+            <img src="/img/P1060577.JPG" alt="Placa BMS / inversor">
+            <div>
+              <h3>BMS / comunicación</h3>
+              <p>Interfaces CAN/RS485 y alimentación.</p>
+            </div>
+          </div>
+          <div class="photo-card">
+            <img src="/img/P1060614.JPG" alt="Diagnóstico de placa Deye">
+            <div>
+              <h3>Diagnóstico</h3>
+              <p>Mediciones y localización de averías.</p>
+            </div>
           </div>
         </div>
       </div>
